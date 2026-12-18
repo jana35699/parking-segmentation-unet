@@ -1,0 +1,46 @@
+{
+  "dataset_id": "Voxel51/AVM_Segmentation_train",
+  "num_classes": 5,
+  "class_names": [
+    "Free Space",
+    "Parking Markers",
+    "Other Vehicles",
+    "Curbs/Pillars/Walls",
+    "Ego Vehicle"
+  ],
+  "class_colors_rgb": [
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      255,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "image_height": 160,
+  "image_width": 320,
+  "base_channels": 32,
+  "normalization": "RGB uint8 / 255",
+  "selected_loss": "ce",
+  "test_macro_iou": 0.7974,
+  "test_macro_dice": 0.8755,
+  "license_note": "The original AVM dataset repository states no license; weights are for coursework/demo use."
+}
